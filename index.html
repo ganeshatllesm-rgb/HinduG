@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiritual Commerce Analytics | Hindu Rituals Intelligence</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fa-solid fa-om logo-icon"></i>
+                <div class="logo-text">
+                    <h1>SAMSARA</h1>
+                    <span>INTELLIGENCE</span>
+                </div>
+            </div>
+            <nav class="side-nav">
+                <a href="#overview" class="nav-item active"><i class="fa-solid fa-chart-line"></i> Dashboard Overview</a>
+                <a href="#trends" class="nav-item"><i class="fa-solid fa-fire"></i> Social Trends (15)</a>
+                <a href="#mapping" class="nav-item"><i class="fa-solid fa-shuffle"></i> Product Mapping</a>
+                <a href="#bestsellers" class="nav-item"><i class="fa-solid fa-trophy"></i> Top 5 Bestsellers</a>
+                <a href="#inventory" class="nav-item"><i class="fa-solid fa-boxes-stacked"></i> Inventory Strategy</a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="user-info">
+                        <h4>Senior Analyst</h4>
+                        <p>E-commerce Intelligence</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-header">
+                <div class="welcome-text">
+                    <h2>Hindu Rituals Commerce Dashboard</h2>
+                    <p>Real-time social listening, semantic trend mapping, and sales performance analysis.</p>
+                </div>
+                <div class="date-badge">
+                    <i class="fa-regular fa-calendar"></i>
+                    <span id="current-date">June 2026</span>
+                </div>
+            </header>
+
+            <!-- Stats Overview Cards -->
+            <section id="overview" class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon viral"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="stat-info">
+                        <h3>6</h3>
+                        <p>Viral Trends Active</p>
+                    </div>
+                    <div class="stat-trend positive"><i class="fa-solid fa-caret-up"></i> +12% this week</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon mapping"><i class="fa-solid fa-circle-nodes"></i></div>
+                    <div class="stat-info">
+                        <h3>19</h3>
+                        <p>Mapped Categories</p>
+                    </div>
+                    <div class="stat-trend"><i class="fa-solid fa-check-double"></i> 100% Coverage</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon volume"><i class="fa-solid fa-chart-simple"></i></div>
+                    <div class="stat-info">
+                        <h3>High</h3>
+                        <p>Avg Engagement</p>
+                    </div>
+                    <div class="stat-trend positive"><i class="fa-solid fa-caret-up"></i> +28% month-on-month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon margin"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <div class="stat-info">
+                        <h3>65%</h3>
+                        <p>Avg Gross Margin</p>
+                    </div>
+                    <div class="stat-trend positive"><i class="fa-solid fa-arrow-trend-up"></i> Peak Season</div>
+                </div>
+            </section>
+
+            <!-- Recommendation Alert -->
+            <section id="inventory" class="alert-section">
+                <div class="luxury-alert">
+                    <div class="alert-pattern"></div>
+                    <div class="alert-content">
+                        <div class="alert-icon-wrap">
+                            <i class="fa-solid fa-circle-exclamation-triangle"></i>
+                        </div>
+                        <div class="alert-text">
+                            <h4>RECOMMENDED INVENTORY ACTION</h4>
+                            <p>Stock up heavily on <strong>Bhimseni Camphor</strong> and pre-order <strong>clay Ganesha idols</strong> to capitalize on the upcoming Shravan month and Ganesh Chaturthi festival cycles.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Trending Tags Grid -->
+            <section id="trends" class="dashboard-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <i class="fa-solid fa-hashtag icon-accent"></i>
+                        <h3>Phase 1: Social Listening Trend Detection</h3>
+                    </div>
+                    <div class="filters-container">
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="trend-search" placeholder="Search trends...">
+                        </div>
+                        <select id="platform-filter">
+                            <option value="all">All Platforms</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="youtube">YouTube</option>
+                            <option value="twitter">Twitter/X</option>
+                            <option value="pinterest">Pinterest</option>
+                            <option value="reddit">Reddit</option>
+                            <option value="facebook">Facebook</option>
+                        </select>
+                        <select id="volume-filter">
+                            <option value="all">All Volumes</option>
+                            <option value="viral">Viral</option>
+                            <option value="high">High</option>
+                            <option value="medium">Medium</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="trends-grid" id="trends-container">
+                    <!-- Cards dynamically rendered by app.js -->
+                </div>
+            </section>
+
+            <!-- Section: Product Mapping Matrix -->
+            <section id="mapping" class="dashboard-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <i class="fa-solid fa-shuffle icon-accent"></i>
+                        <h3>Phase 2: Semantic Inventory Mapping Matrix</h3>
+                    </div>
+                </div>
+                <div class="table-card">
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Social Media Tag</th>
+                                    <th>Best Match Inventory Category</th>
+                                    <th>Mapping Rationale</th>
+                                    <th>Suggested Bundle / Upsell</th>
+                                </tr>
+                            </thead>
+                            <tbody id="mapping-table-body">
+                                <!-- Rows dynamically rendered by app.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section: Top 5 Selling Products -->
+            <section id="bestsellers" class="dashboard-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <i class="fa-solid fa-award icon-accent"></i>
+                        <h3>Phase 3: Cross-Platform Sales Intelligence (Top 5 Products)</h3>
+                    </div>
+                </div>
+                <div class="bestsellers-grid" id="bestsellers-container">
+                    <!-- Top 5 dynamically rendered by app.js -->
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <p>&copy; 2026 Samsara Retail Intelligence Corp. All rights reserved. Data verified against Amazon, Flipkart, IndiaMART, Etsy & Meesho APIs.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Notification Toast for Copied Captions -->
+    <div id="toast" class="toast-notification">
+        <i class="fa-solid fa-circle-check"></i> Caption copied to clipboard!
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
